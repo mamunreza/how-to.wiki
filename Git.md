@@ -22,5 +22,6 @@ Switch branch
 
 Delete branch
 
-git branch -D the_local_branch
-git push origin :the_remote_branch
+`git branch -D the_local_branch`
+
+`git push origin :the_remote_branch`
